@@ -1,0 +1,38 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.15.3, pytest-9.2.0, pluggy-1.7.0 -- D:\AKSA\Task_3\LibraryManagementSystem_1\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AKSA\Task_3\LibraryManagementSystem_1
+plugins: anyio-4.16.0
+collecting ... collected 23 items
+
+tests/test_auth.py::test_admin_login_success PASSED                      [  4%]
+tests/test_auth.py::test_staff_login_success PASSED                      [  8%]
+tests/test_auth.py::test_login_invalid_credentials PASSED                [ 13%]
+tests/test_auth.py::test_protected_endpoint_requires_token PASSED        [ 17%]
+tests/test_auth.py::test_invalid_bearer_token_rejected PASSED            [ 21%]
+tests/test_auth.py::test_admin_can_register_new_user PASSED              [ 26%]
+tests/test_auth.py::test_duplicate_username_rejected PASSED              [ 30%]
+tests/test_auth.py::test_staff_cannot_register_user PASSED               [ 34%]
+tests/test_books.py::test_admin_book_crud_lifecycle PASSED               [ 39%]
+tests/test_books.py::test_staff_read_only_on_books PASSED                [ 43%]
+tests/test_books.py::test_duplicate_isbn_blocked PASSED                  [ 47%]
+tests/test_books.py::test_search_and_pagination PASSED                   [ 52%]
+tests/test_books.py::test_cannot_reduce_total_copies_below_borrowed PASSED [ 56%]
+tests/test_books.py::test_cannot_delete_book_with_unreturned_or_historical_borrowing PASSED [ 60%]
+tests/test_borrowing.py::test_borrow_and_return_on_time_flow PASSED      [ 65%]
+tests/test_borrowing.py::test_zero_available_copies_blocked PASSED       [ 69%]
+tests/test_borrowing.py::test_inactive_member_cannot_borrow PASSED       [ 73%]
+tests/test_borrowing.py::test_overdue_member_blocked_and_exact_fine_calculated PASSED [ 78%]
+tests/test_borrowing.py::test_reports_endpoints PASSED                   [ 82%]
+tests/test_members.py::test_staff_member_crud_lifecycle PASSED           [ 86%]
+tests/test_members.py::test_duplicate_email_and_invalid_email PASSED     [ 91%]
+tests/test_members.py::test_cannot_delete_member_with_unreturned_or_historical_borrowing PASSED [ 95%]
+tests/test_members.py::test_member_search_and_status_filter PASSED       [100%]
+
+============================== warnings summary ===============================
+venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\AKSA\Task_3\LibraryManagementSystem_1\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 23 passed, 1 warning in 15.53s ========================
