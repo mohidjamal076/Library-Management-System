@@ -3,6 +3,11 @@
 A production-ready **3-tier Library Management System** built with **FastAPI**, **SQLAlchemy ORM**, **SQLite**, and **Streamlit**. The Streamlit presentation tier communicates with the FastAPI application tier exclusively over HTTP (`requests`) and never imports backend modules or accesses the database directly.
 
 ---
+## Demonstration Video
+
+https://github.com/user-attachments/assets/d6377c4b-6dbd-4e04-9ccb-8832db97f9e3
+
+---
 
 ## Architecture Overview
 
