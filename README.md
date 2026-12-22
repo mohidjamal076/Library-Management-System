@@ -7,6 +7,11 @@ A production-ready **3-tier Library Management System** built with **FastAPI**, 
 
 https://github.com/user-attachments/assets/d6377c4b-6dbd-4e04-9ccb-8832db97f9e3
 
+
+
+https://github.com/user-attachments/assets/45074538-6ea0-4ab8-bb62-d94852885478
+
+
 ---
 
 ## Architecture Overview
